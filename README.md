@@ -16,15 +16,7 @@
     <h2>วัชรพล ประกอบไวทยกิจ</h2>
     <p>สิ่งที่ชอบ: เล่นเกมฟังเพลง</p>
     <p>อายุ: 19 ปี</p>
-    
-    <div class="contact-info">
-        <h3>ข้อมูลติดต่อ</h3>
-        <ul>
-            <li>Email: 67021242@up.ac.th</li>
-            <li>Phone: 0941835485</li>
-            <li>GitHub: <a href="https://github.com/Qewwef">github.com/yourprofile</a></li>
-        </ul>
-    </div>
+
 </div>
 
 <footer>
